@@ -32,7 +32,7 @@ Keycloak gebruikt lokale serviceaccounts als testidentiteiten, ook voor menselij
 
 ## Lokale testresultaten
 
-De lokale run leverde 7 geslaagde tests en de volgende uitkomsten op.
+De lokale run leverde 8 geslaagde tests en de volgende uitkomsten op.
 
 ```text
 01  NEE    Geen permanent recht.

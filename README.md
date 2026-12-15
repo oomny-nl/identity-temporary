@@ -32,7 +32,7 @@ Keycloak service accounts stand in for the actors, including people. The demo co
 
 ## Local test results
 
-The local run passed 7 tests and produced these decisions.
+The local run passed 8 tests and produced these decisions.
 
 ```text
 01  DENY   No standing permission.
