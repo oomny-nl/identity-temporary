@@ -2,7 +2,12 @@
 
 [Nederlands](README.nl.md)
 
+[Watch the local replay · 64 s](https://github.com/oomny-nl/identity-2027/blob/main/walkthroughs/identity-temporary.en.mp4)
+· [Read the transcript](https://github.com/oomny-nl/identity-2027/blob/main/walkthroughs/identity-temporary.en.json)
+
 An operator requests 15 minutes to publish. A second person must approve. Watch the exact expiry boundary, then close a second task after 30 seconds.
+
+![Local outcomes in order · identity-temporary](walkthrough.en.gif)
 
 ## Run the case
 

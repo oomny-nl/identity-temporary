@@ -2,7 +2,12 @@
 
 [English](README.md)
 
+[Bekijk de lokale proef · 64 s](https://github.com/oomny-nl/identity-2027/blob/main/walkthroughs/identity-temporary.nl.mp4)
+· [Lees de stappen](https://github.com/oomny-nl/identity-2027/blob/main/walkthroughs/identity-temporary.nl.json)
+
 Een beheerder vraagt vijftien minuten publicatierecht aan. Een collega moet goedkeuren. Bekijk het exacte vervalmoment en sluit een tweede taak al na dertig seconden.
+
+![De stappen van de lokale proef · identity-temporary](walkthrough.nl.gif)
 
 ## Zelf uitvoeren
 
