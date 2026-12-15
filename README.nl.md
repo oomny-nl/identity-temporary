@@ -1,11 +1,12 @@
-# Wanneer stopt tijdelijke toegang echt?
+![Oomny · Tijdelijke rechten](assets/cover.nl.svg)
 
-[English](README.md)
+# Wanneer stopt tijdelijke toegang?
 
-[Bekijk de lokale proef · 64 s](https://github.com/oomny-nl/identity-2027/blob/main/walkthroughs/identity-temporary.nl.mp4)
-· [Lees de stappen](https://github.com/oomny-nl/identity-2027/blob/main/walkthroughs/identity-temporary.nl.json)
+[English](README.md) · [Alle demo’s](https://github.com/oomny-nl/identity-2027/blob/main/README.nl.md)
 
 Een beheerder vraagt vijftien minuten publicatierecht aan. Een collega moet goedkeuren. Bekijk het exacte vervalmoment en sluit een tweede taak al na dertig seconden.
+
+[Bekijk de samenvatting · 64 s](https://github.com/oomny-nl/identity-2027/blob/main/walkthroughs/identity-temporary.nl.mp4) · [Lees de stappen](https://github.com/oomny-nl/identity-2027/blob/main/walkthroughs/identity-temporary.nl.json)
 
 ![De stappen van de lokale proef · identity-temporary](walkthrough.nl.gif)
 
