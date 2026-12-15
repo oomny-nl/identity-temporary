@@ -1,4 +1,4 @@
-![Oomny · Tijdelijke rechten](assets/cover.nl.svg)
+![Lindevoort · Tijdelijke rechten](assets/cover.nl.svg)
 
 # Wanneer stopt tijdelijke toegang?
 

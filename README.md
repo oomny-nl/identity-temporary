@@ -1,4 +1,4 @@
-![Oomny · Temporary privileges](assets/cover.en.svg)
+![Lindevoort · Temporary privileges](assets/cover.en.svg)
 
 # When does temporary access end?
 
