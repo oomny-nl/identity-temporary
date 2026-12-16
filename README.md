@@ -48,8 +48,16 @@ The local run passed 8 tests and produced these decisions.
 
 Use `FORMAT=json make demo` for one JSON record per step. Unexpected outcomes stop the demo. `make down` removes the disposable lab.
 
-## Untested integrations
+## When did Microsoft Entra remove the group membership?
 
-Entra PIM for Groups, Azure RBAC, Entra Conditional Access, OpenBao.
+In a separate PIM for Groups test, the account was still a member **8.9 seconds
+after expiry**. At 13.1 seconds it was gone. When we requested early removal,
+the account was still a member after 10.5 seconds and gone after 13.6 seconds.
+
+These are observation times. One person operated both accounts. We still need
+to test independent approval and verify when the application actually denies
+access. Azure RBAC, Conditional Access and OpenBao were outside this test.
+
+[See the measurements and limitations](https://github.com/oomny-nl/identity-2027/blob/main/PLATFORMS.md)
 
 IAM 2027 · Trends 3, 4, 6, 7 · [Apache-2.0](LICENSE)

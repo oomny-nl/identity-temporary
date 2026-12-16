@@ -48,8 +48,17 @@ De lokale run leverde 8 geslaagde tests en de volgende uitkomsten op.
 
 Met `FORMAT=json make demo` krijg je één JSON-regel per stap. Een onverwachte uitkomst stopt de demo. `make down` verwijdert de lokale demo-omgeving.
 
-## Nog niet gevalideerd
+## Wanneer verdween het groepslidmaatschap in Microsoft Entra?
 
-Entra PIM for Groups, Azure RBAC, Entra Conditional Access, OpenBao.
+Bij een aparte proef met PIM for Groups was het account **8,9 seconden na de
+eindtijd** nog lid. Na 13,1 seconden was het lidmaatschap verdwenen. Bij eerdere
+intrekking zagen we het nog 10,5 seconden na de aanvraag en na 13,6 seconden
+was het verdwenen.
+
+Dit zijn meetmomenten. Eén persoon bediende beide accounts. We moeten nog toetsen
+of een onafhankelijke collega de aanvraag kan goedkeuren en wanneer de applicatie
+toegang weigert. Azure RBAC, Conditional Access en OpenBao vielen buiten deze proef.
+
+[Bekijk de metingen en beperkingen](https://github.com/oomny-nl/identity-2027/blob/main/PLATFORMS.nl.md)
 
 IAM 2027 · Trends 3, 4, 6, 7 · [Apache-2.0](LICENSE)
