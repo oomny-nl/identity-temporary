@@ -2,13 +2,13 @@
 
 # Wanneer stopt tijdelijke toegang?
 
-[English](README.md) · [Alle demo’s](https://github.com/oomny-nl/identity-2027/blob/main/README.nl.md)
+[English](README.md) · [Alle demo’s](https://github.com/oomny-nl/.github/blob/main/profile/README.nl.md)
 
 Een beheerder vraagt vijftien minuten publicatierecht aan. Een collega moet goedkeuren. Bekijk het exacte vervalmoment en sluit een tweede taak al na dertig seconden.
 
-[Bekijk de samenvatting · 64 s](https://github.com/oomny-nl/identity-2027/blob/main/walkthroughs/identity-temporary.nl.mp4) · [Lees de stappen](https://github.com/oomny-nl/identity-2027/blob/main/walkthroughs/identity-temporary.nl.json)
+[Bekijk de samenvatting · 64 s](walkthroughs/identity-temporary.nl.mp4) · [Lees de stappen](walkthroughs/identity-temporary.nl.md)
 
-![De stappen van de lokale proef · identity-temporary](walkthrough.nl.gif)
+[![De stappen van de lokale proef · identity-temporary](walkthrough.nl.gif)](walkthroughs/identity-temporary.nl.mp4)
 
 ## Zelf uitvoeren
 
@@ -86,6 +86,6 @@ activering in, herstelden de instelling en verwijderden de groep. Dit zijn
 meetmomenten. De vertraging kan variëren. Onafhankelijke menselijke goedkeuring
 en het lezen van blobs moeten nog worden getest.
 
-[Bekijk de metingen en beperkingen](https://github.com/oomny-nl/identity-2027/blob/main/PLATFORMS.nl.md)
+[Vergelijk de leveranciersproeven](https://github.com/oomny-nl/.github/blob/main/RESULTS.nl.md)
 
 IAM 2027 · Trends 3, 4, 6, 7 · [Apache-2.0](LICENSE)

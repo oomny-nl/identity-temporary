@@ -2,13 +2,13 @@
 
 # When does temporary access end?
 
-[Nederlands](README.nl.md) · [All demos](https://github.com/oomny-nl/identity-2027)
+[Nederlands](README.nl.md) · [All demos](https://github.com/oomny-nl)
 
 An operator requests 15 minutes to publish. A second person must approve. Watch the exact expiry boundary, then close a second task after 30 seconds.
 
-[Watch the summary · 64 s](https://github.com/oomny-nl/identity-2027/blob/main/walkthroughs/identity-temporary.en.mp4) · [Read the transcript](https://github.com/oomny-nl/identity-2027/blob/main/walkthroughs/identity-temporary.en.json)
+[Watch the summary · 64 s](walkthroughs/identity-temporary.en.mp4) · [Read the transcript](walkthroughs/identity-temporary.en.md)
 
-![Local outcomes in order · identity-temporary](walkthrough.en.gif)
+[![Local outcomes in order · identity-temporary](walkthrough.en.gif)](walkthroughs/identity-temporary.en.mp4)
 
 ## Run the case
 
@@ -84,6 +84,6 @@ The second grant was due to expire at 11:08:22.877. We removed eligibility,
 restored the test policy and deleted the group. These are sample times, not
 latency guarantees. Independent human review and blob access remain untested.
 
-[See the measurements and limitations](https://github.com/oomny-nl/identity-2027/blob/main/PLATFORMS.md)
+[Compare the provider tests](https://github.com/oomny-nl/.github/blob/main/RESULTS.md)
 
 IAM 2027 · Trends 3, 4, 6, 7 · [Apache-2.0](LICENSE)
