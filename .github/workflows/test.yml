@@ -13,5 +13,6 @@ jobs:
       - run: make test
       - run: make demo
       - run: make demo LANGUAGE=nl
+      - run: make bao
       - if: always()
         run: make down
