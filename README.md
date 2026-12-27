@@ -51,7 +51,7 @@ Use `FORMAT=json make demo` for one JSON record per step. Unexpected outcomes st
 ## Does the service itself refuse an expired token?
 
 Run `make bao`, then `make down`. The client checks that both synthetic reports
-exist in an in-memory OpenBao 2.7.3 server. After approval in OPA and a check
+exist in an in-memory OpenBao 2.7.4 server. After approval in OPA and a check
 in OpenFGA, it issues a non-renewable token that can read C-17 for five seconds.
 C-18 returns HTTP 403. Once the token expires, C-17 also returns HTTP 403.
 The client revokes a second token before its 45 seconds are up and checks the

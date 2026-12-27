@@ -51,7 +51,7 @@ Met `FORMAT=json make demo` krijg je één JSON-regel per stap. Een onverwachte 
 ## Weigert de dienst zelf een verlopen token?
 
 Voer `make bao LANGUAGE=nl` uit en daarna `make down`. De client controleert
-of beide fictieve rapporten in OpenBao 2.7.3 staan. Na goedkeuring door OPA
+of beide fictieve rapporten in OpenBao 2.7.4 staan. Na goedkeuring door OPA
 en controle door OpenFGA krijgt de gebruiker een niet-verlengbaar token voor
 vijf seconden. C-17 is leesbaar en C-18 geeft HTTP 403. Na vijf seconden
 geeft ook C-17 HTTP 403. De client trekt een tweede token in voordat de
